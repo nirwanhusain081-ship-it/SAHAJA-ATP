@@ -1,0 +1,1174 @@
+{
+  "users": [
+    {
+      "id": "user-1",
+      "email": "nirwanh52@gmail.com",
+      "name": "Nirwan Husain, S.Pd.",
+      "nip": "198908202024212050",
+      "role": "Guru",
+      "schoolId": "school-1",
+      "createdAt": "2026-07-06T21:37:27.007Z",
+      "updatedAt": "2026-07-06T21:37:27.007Z"
+    }
+  ],
+  "schools": [
+    {
+      "id": "school-1",
+      "npsn": "40501838",
+      "name": "SD Negeri 04 Buntulia",
+      "address": "Jl. Pendidikan No. 45, Jakarta",
+      "principalName": "Drs. Mulyadi, M.Pd.",
+      "principalNip": "19680512 199403 1 005",
+      "createdAt": "2026-07-06T21:37:27.007Z",
+      "updatedAt": "2026-07-06T21:37:27.007Z"
+    }
+  ],
+  "teachers": [
+    {
+      "id": "teacher-1",
+      "nip": "198908202024212050",
+      "name": "Nirwan Husain, S.Pd.",
+      "schoolId": "school-1",
+      "email": "nirwanh52@gmail.com",
+      "phone": "081234567890",
+      "createdAt": "2026-07-06T21:37:27.007Z",
+      "updatedAt": "2026-07-06T21:37:27.007Z"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "sub-1",
+      "name": "Bahasa Indonesia",
+      "code": "BIN",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": [
+        "Kelas 7",
+        "Kelas 8",
+        "Kelas 9"
+      ]
+    },
+    {
+      "id": "sub-2",
+      "name": "Matematika",
+      "code": "MAT",
+      "jenjang": "SD",
+      "fase": "Fase A, B, C",
+      "kelas": [
+        "Kelas 1",
+        "Kelas 2",
+        "Kelas 3",
+        "Kelas 4",
+        "Kelas 5",
+        "Kelas 6"
+      ]
+    },
+    {
+      "id": "sub-3",
+      "name": "IPAS (IPA & IPS)",
+      "code": "IPS",
+      "jenjang": "SD",
+      "fase": "Fase B, C",
+      "kelas": [
+        "Kelas 3",
+        "Kelas 4",
+        "Kelas 5",
+        "Kelas 6"
+      ]
+    },
+    {
+      "id": "sub-4",
+      "name": "Bahasa Indonesia",
+      "code": "BIN-SD",
+      "jenjang": "SD",
+      "fase": "Fase A, B, C",
+      "kelas": [
+        "Kelas 1",
+        "Kelas 2",
+        "Kelas 3",
+        "Kelas 4",
+        "Kelas 5",
+        "Kelas 6"
+      ]
+    },
+    {
+      "id": "sub-5",
+      "name": "Bahasa Inggris",
+      "code": "BIG",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": [
+        "Kelas 7",
+        "Kelas 8",
+        "Kelas 9"
+      ]
+    },
+    {
+      "id": "sub-6",
+      "name": "Pendidikan Pancasila",
+      "code": "PPN",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": [
+        "Kelas 7",
+        "Kelas 8",
+        "Kelas 9"
+      ]
+    },
+    {
+      "id": "sub-7",
+      "name": "Pendidikan Anak Usia Dini (Fondasi)",
+      "code": "PAUD-FON",
+      "jenjang": "PAUD",
+      "fase": "Fondasi",
+      "kelas": [
+        "Kelompok Bermain",
+        "TK A",
+        "TK B"
+      ]
+    },
+    {
+      "id": "sub-8",
+      "name": "Matematika",
+      "code": "MAT-SMP",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": [
+        "Kelas 7",
+        "Kelas 8",
+        "Kelas 9"
+      ]
+    },
+    {
+      "id": "sub-9",
+      "name": "IPA",
+      "code": "IPA-SMP",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": [
+        "Kelas 7",
+        "Kelas 8",
+        "Kelas 9"
+      ]
+    },
+    {
+      "id": "sub-paud-1",
+      "name": "Nilai Agama dan Budi Pekerti",
+      "code": "PAUD-NABP",
+      "jenjang": "PAUD",
+      "fase": "Fondasi",
+      "kelas": [
+        "Kelompok Bermain",
+        "TK A",
+        "TK B"
+      ]
+    },
+    {
+      "id": "sub-paud-2",
+      "name": "Jati Diri",
+      "code": "PAUD-JD",
+      "jenjang": "PAUD",
+      "fase": "Fondasi",
+      "kelas": [
+        "Kelompok Bermain",
+        "TK A",
+        "TK B"
+      ]
+    },
+    {
+      "id": "sub-paud-3",
+      "name": "Dasar-dasar Literasi, Matematika, Sains, Teknologi, Rekayasa, dan Seni (STEAM)",
+      "code": "PAUD-STEAM",
+      "jenjang": "PAUD",
+      "fase": "Fondasi",
+      "kelas": [
+        "Kelompok Bermain",
+        "TK A",
+        "TK B"
+      ]
+    },
+    {
+      "id": "sub-paud-ml",
+      "name": "Muatan Lokal",
+      "code": "PAUD-MULOK",
+      "jenjang": "PAUD",
+      "fase": "Fondasi",
+      "kelas": [
+        "Kelompok Bermain",
+        "TK A",
+        "TK B"
+      ]
+    },
+    {
+      "id": "sub-paud-kka",
+      "name": "Kokurikuler / KKA (Projek Penguatan Profil Pelajar Pancasila)",
+      "code": "PAUD-KKA",
+      "jenjang": "PAUD",
+      "fase": "Fondasi",
+      "kelas": [
+        "Kelompok Bermain",
+        "TK A",
+        "TK B"
+      ]
+    },
+    {
+      "id": "sub-sd-pabp-islam",
+      "name": "Pendidikan Agama Islam dan Budi Pekerti",
+      "code": "SD-PAI",
+      "jenjang": "SD",
+      "fase": "Fase A, B, C",
+      "kelas": [
+        "Kelas 1",
+        "Kelas 2",
+        "Kelas 3",
+        "Kelas 4",
+        "Kelas 5",
+        "Kelas 6"
+      ]
+    },
+    {
+      "id": "sub-sd-pabp-kristen",
+      "name": "Pendidikan Agama Kristen dan Budi Pekerti",
+      "code": "SD-PAK",
+      "jenjang": "SD",
+      "fase": "Fase A, B, C",
+      "kelas": [
+        "Kelas 1",
+        "Kelas 2",
+        "Kelas 3",
+        "Kelas 4",
+        "Kelas 5",
+        "Kelas 6"
+      ]
+    },
+    {
+      "id": "sub-sd-pabp-katolik",
+      "name": "Pendidikan Agama Katolik dan Budi Pekerti",
+      "code": "SD-PAKat",
+      "jenjang": "SD",
+      "fase": "Fase A, B, C",
+      "kelas": [
+        "Kelas 1",
+        "Kelas 2",
+        "Kelas 3",
+        "Kelas 4",
+        "Kelas 5",
+        "Kelas 6"
+      ]
+    },
+    {
+      "id": "sub-sd-pabp-hindu",
+      "name": "Pendidikan Agama Hindu dan Budi Pekerti",
+      "code": "SD-PAH",
+      "jenjang": "SD",
+      "fase": "Fase A, B, C",
+      "kelas": [
+        "Kelas 1",
+        "Kelas 2",
+        "Kelas 3",
+        "Kelas 4",
+        "Kelas 5",
+        "Kelas 6"
+      ]
+    },
+    {
+      "id": "sub-sd-pabp-buddha",
+      "name": "Pendidikan Agama Buddha dan Budi Pekerti",
+      "code": "SD-PAB",
+      "jenjang": "SD",
+      "fase": "Fase A, B, C",
+      "kelas": [
+        "Kelas 1",
+        "Kelas 2",
+        "Kelas 3",
+        "Kelas 4",
+        "Kelas 5",
+        "Kelas 6"
+      ]
+    },
+    {
+      "id": "sub-sd-pabp-khonghucu",
+      "name": "Pendidikan Agama Khonghucu dan Budi Pekerti",
+      "code": "SD-PAKh",
+      "jenjang": "SD",
+      "fase": "Fase A, B, C",
+      "kelas": [
+        "Kelas 1",
+        "Kelas 2",
+        "Kelas 3",
+        "Kelas 4",
+        "Kelas 5",
+        "Kelas 6"
+      ]
+    },
+    {
+      "id": "sub-sd-pabp-kepercayaan",
+      "name": "Pendidikan Kepercayaan terhadap Tuhan YME dan Budi Pekerti",
+      "code": "SD-PK",
+      "jenjang": "SD",
+      "fase": "Fase A, B, C",
+      "kelas": [
+        "Kelas 1",
+        "Kelas 2",
+        "Kelas 3",
+        "Kelas 4",
+        "Kelas 5",
+        "Kelas 6"
+      ]
+    },
+    {
+      "id": "sub-sd-pancasila",
+      "name": "Pendidikan Pancasila",
+      "code": "SD-PPN",
+      "jenjang": "SD",
+      "fase": "Fase A, B, C",
+      "kelas": [
+        "Kelas 1",
+        "Kelas 2",
+        "Kelas 3",
+        "Kelas 4",
+        "Kelas 5",
+        "Kelas 6"
+      ]
+    },
+    {
+      "id": "sub-sd-pjok",
+      "name": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+      "code": "SD-PJOK",
+      "jenjang": "SD",
+      "fase": "Fase A, B, C",
+      "kelas": [
+        "Kelas 1",
+        "Kelas 2",
+        "Kelas 3",
+        "Kelas 4",
+        "Kelas 5",
+        "Kelas 6"
+      ]
+    },
+    {
+      "id": "sub-sd-seni-musik",
+      "name": "Seni Musik",
+      "code": "SD-SM",
+      "jenjang": "SD",
+      "fase": "Fase A, B, C",
+      "kelas": [
+        "Kelas 1",
+        "Kelas 2",
+        "Kelas 3",
+        "Kelas 4",
+        "Kelas 5",
+        "Kelas 6"
+      ]
+    },
+    {
+      "id": "sub-sd-seni-rupa",
+      "name": "Seni Rupa",
+      "code": "SD-SR",
+      "jenjang": "SD",
+      "fase": "Fase A, B, C",
+      "kelas": [
+        "Kelas 1",
+        "Kelas 2",
+        "Kelas 3",
+        "Kelas 4",
+        "Kelas 5",
+        "Kelas 6"
+      ]
+    },
+    {
+      "id": "sub-sd-seni-teater",
+      "name": "Seni Teater",
+      "code": "SD-ST",
+      "jenjang": "SD",
+      "fase": "Fase A, B, C",
+      "kelas": [
+        "Kelas 1",
+        "Kelas 2",
+        "Kelas 3",
+        "Kelas 4",
+        "Kelas 5",
+        "Kelas 6"
+      ]
+    },
+    {
+      "id": "sub-sd-seni-tari",
+      "name": "Seni Tari",
+      "code": "SD-STari",
+      "jenjang": "SD",
+      "fase": "Fase A, B, C",
+      "kelas": [
+        "Kelas 1",
+        "Kelas 2",
+        "Kelas 3",
+        "Kelas 4",
+        "Kelas 5",
+        "Kelas 6"
+      ]
+    },
+    {
+      "id": "sub-sd-bahasa-inggris",
+      "name": "Bahasa Inggris",
+      "code": "SD-BIG",
+      "jenjang": "SD",
+      "fase": "Fase A, B, C",
+      "kelas": [
+        "Kelas 1",
+        "Kelas 2",
+        "Kelas 3",
+        "Kelas 4",
+        "Kelas 5",
+        "Kelas 6"
+      ]
+    },
+    {
+      "id": "sub-sd-mulok",
+      "name": "Muatan Lokal (Bahasa Daerah / Potensi Daerah)",
+      "code": "SD-MULOK",
+      "jenjang": "SD",
+      "fase": "Fase A, B, C",
+      "kelas": [
+        "Kelas 1",
+        "Kelas 2",
+        "Kelas 3",
+        "Kelas 4",
+        "Kelas 5",
+        "Kelas 6"
+      ]
+    },
+    {
+      "id": "sub-sd-kka",
+      "name": "Kokurikuler / KKA (Projek Penguatan Profil Pelajar Pancasila)",
+      "code": "SD-KKA",
+      "jenjang": "SD",
+      "fase": "Fase A, B, C",
+      "kelas": [
+        "Kelas 1",
+        "Kelas 2",
+        "Kelas 3",
+        "Kelas 4",
+        "Kelas 5",
+        "Kelas 6"
+      ]
+    },
+    {
+      "id": "sub-smp-pabp-islam",
+      "name": "Pendidikan Agama Islam dan Budi Pekerti",
+      "code": "SMP-PAI",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": [
+        "Kelas 7",
+        "Kelas 8",
+        "Kelas 9"
+      ]
+    },
+    {
+      "id": "sub-smp-pabp-kristen",
+      "name": "Pendidikan Agama Kristen dan Budi Pekerti",
+      "code": "SMP-PAK",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": [
+        "Kelas 7",
+        "Kelas 8",
+        "Kelas 9"
+      ]
+    },
+    {
+      "id": "sub-smp-pabp-katolik",
+      "name": "Pendidikan Agama Katolik dan Budi Pekerti",
+      "code": "SMP-PAKat",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": [
+        "Kelas 7",
+        "Kelas 8",
+        "Kelas 9"
+      ]
+    },
+    {
+      "id": "sub-smp-pabp-hindu",
+      "name": "Pendidikan Agama Hindu dan Budi Pekerti",
+      "code": "SMP-PAH",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": [
+        "Kelas 7",
+        "Kelas 8",
+        "Kelas 9"
+      ]
+    },
+    {
+      "id": "sub-smp-pabp-buddha",
+      "name": "Pendidikan Agama Buddha dan Budi Pekerti",
+      "code": "SMP-PAB",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": [
+        "Kelas 7",
+        "Kelas 8",
+        "Kelas 9"
+      ]
+    },
+    {
+      "id": "sub-smp-pabp-khonghucu",
+      "name": "Pendidikan Agama Khonghucu dan Budi Pekerti",
+      "code": "SMP-PAKh",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": [
+        "Kelas 7",
+        "Kelas 8",
+        "Kelas 9"
+      ]
+    },
+    {
+      "id": "sub-smp-pabp-kepercayaan",
+      "name": "Pendidikan Kepercayaan terhadap Tuhan YME dan Budi Pekerti",
+      "code": "SMP-PK",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": [
+        "Kelas 7",
+        "Kelas 8",
+        "Kelas 9"
+      ]
+    },
+    {
+      "id": "sub-smp-ips",
+      "name": "Ilmu Pengetahuan Sosial (IPS)",
+      "code": "SMP-IPS",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": [
+        "Kelas 7",
+        "Kelas 8",
+        "Kelas 9"
+      ]
+    },
+    {
+      "id": "sub-smp-pjok",
+      "name": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+      "code": "SMP-PJOK",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": [
+        "Kelas 7",
+        "Kelas 8",
+        "Kelas 9"
+      ]
+    },
+    {
+      "id": "sub-smp-informatika",
+      "name": "Informatika",
+      "code": "SMP-INF",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": [
+        "Kelas 7",
+        "Kelas 8",
+        "Kelas 9"
+      ]
+    },
+    {
+      "id": "sub-smp-seni-musik",
+      "name": "Seni Musik",
+      "code": "SMP-SM",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": [
+        "Kelas 7",
+        "Kelas 8",
+        "Kelas 9"
+      ]
+    },
+    {
+      "id": "sub-smp-seni-rupa",
+      "name": "Seni Rupa",
+      "code": "SMP-SR",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": [
+        "Kelas 7",
+        "Kelas 8",
+        "Kelas 9"
+      ]
+    },
+    {
+      "id": "sub-smp-seni-teater",
+      "name": "Seni Teater",
+      "code": "SMP-ST",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": [
+        "Kelas 7",
+        "Kelas 8",
+        "Kelas 9"
+      ]
+    },
+    {
+      "id": "sub-smp-seni-tari",
+      "name": "Seni Tari",
+      "code": "SMP-STari",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": [
+        "Kelas 7",
+        "Kelas 8",
+        "Kelas 9"
+      ]
+    },
+    {
+      "id": "sub-smp-prakarya",
+      "name": "Prakarya (Budi Daya/Kerajinan/Rekayasa/Pengolahan)",
+      "code": "SMP-PRAK",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": [
+        "Kelas 7",
+        "Kelas 8",
+        "Kelas 9"
+      ]
+    },
+    {
+      "id": "sub-smp-mulok",
+      "name": "Muatan Lokal (Bahasa Daerah / Potensi Daerah)",
+      "code": "SMP-MULOK",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": [
+        "Kelas 7",
+        "Kelas 8",
+        "Kelas 9"
+      ]
+    },
+    {
+      "id": "sub-smp-kka",
+      "name": "Kokurikuler / KKA (Projek Penguatan Profil Pelajar Pancasila)",
+      "code": "SMP-KKA",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": [
+        "Kelas 7",
+        "Kelas 8",
+        "Kelas 9"
+      ]
+    }
+  ],
+  "curriculum": [
+    {
+      "id": "cur-1",
+      "jenjang": "SD",
+      "fase": "Fase A",
+      "subjectId": "sub-4",
+      "subjectName": "Bahasa Indonesia",
+      "totalJpYear": 252,
+      "jpPerWeek": 7,
+      "jpSemester1": 126,
+      "jpSemester2": 126
+    },
+    {
+      "id": "cur-2",
+      "jenjang": "SD",
+      "fase": "Fase B",
+      "subjectId": "sub-2",
+      "subjectName": "Matematika",
+      "totalJpYear": 180,
+      "jpPerWeek": 5,
+      "jpSemester1": 90,
+      "jpSemester2": 90
+    },
+    {
+      "id": "cur-3",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "subjectId": "sub-1",
+      "subjectName": "Bahasa Indonesia",
+      "totalJpYear": 216,
+      "jpPerWeek": 6,
+      "jpSemester1": 108,
+      "jpSemester2": 108
+    },
+    {
+      "id": "cur-4",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "subjectId": "sub-5",
+      "subjectName": "Bahasa Inggris",
+      "totalJpYear": 144,
+      "jpPerWeek": 4,
+      "jpSemester1": 72,
+      "jpSemester2": 72
+    },
+    {
+      "id": "cur-5",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "subjectId": "sub-6",
+      "subjectName": "Pendidikan Pancasila",
+      "totalJpYear": 108,
+      "jpPerWeek": 3,
+      "jpSemester1": 54,
+      "jpSemester2": 54
+    },
+    {
+      "id": "cur-6",
+      "jenjang": "PAUD",
+      "fase": "Fondasi",
+      "subjectId": "sub-7",
+      "subjectName": "Pendidikan Anak Usia Dini (Fondasi)",
+      "totalJpYear": 0,
+      "jpPerWeek": 0,
+      "jpSemester1": 0,
+      "jpSemester2": 0,
+      "description": "PAUD menggunakan pendekatan tematik terintegrasi tanpa JP kaku (±900 menit/minggu)."
+    }
+  ],
+  "cp_documents": [
+    {
+      "id": "cp-usr-1784116115139",
+      "title": "CP Matematika Fase C - Auto Save",
+      "content": "Bilangan\tBidang kajian Bilangan membahas tentang angka sebagai simbol bilangan, konsep bilangan, operasi hitung bilangan, dan relasi antara berbagai operasi hitung bilangan dalam sub-elemen representasi visual, sifat urutan, dan operasi.\nAljabar\tBidang kajian Aljabar membahas tentang aljabar non-formal dalam bentuk simbol gambar sampai dengan aljabar formal dalam bentuk simbol huruf yang mewakili bilangan tertentu dalam sub-elemen persamaan dan pertidaksamaan, relasi dan pola bilangan, serta rasio dan proporsi.\nPengukuran\tBidang kajian Pengukuran membahas tentang besaran-besaran pengukuran, cara mengukur besaran tertentu, dan membuktikan prinsip atau teorema terkait besaran tertentu dalam sub-elemen pengukuran besaran geometris dan non-geometris.\nGeometri\tBidang kajian Geometri membahas tentang berbagai bentuk bangun datar dan bangun ruang serta ciri-cirinya dalam sub-elemen geometri datar dan geometri ruang.\nAnalisis Data dan Peluang\tBidang kajian Analisis Data dan Peluang membahas tentang pengertian data, jenis-jenis data, pengolahan data dalam berbagai bentuk representasi, dan analisis data kuantitatif terkait pemusatan dan penyebaran data serta peluang munculnya suatu data atau kejadian tertentu dalam sub-elemen data dan representasinya, serta ketidakpastian dan peluang.\n",
+      "subjectName": "Matematika",
+      "jenjang": "SD",
+      "fase": "Fase C",
+      "kelas": "Kelas 5",
+      "updatedAt": "2026-07-15T11:48:35.139Z"
+    },
+    {
+      "id": "cp-usr-1784116009446",
+      "title": "CP Bahasa Indonesia Fase D - Auto Save",
+      "content": "Peserta didik memiliki kemampuan berbahasa untuk berkomunikasi dan bernalar sesuai dengan tujuan, konteks sosial, dan akademis. Peserta didik mampu memahami, mengolah, dan menginterpretasi informasi paparan tentang topik yang beragam dan karya sastra. Peserta didik mampu berpartisipasi aktif dalam diskusi, mempresentasikan gagasan secara lisan dan tertulis secara logis dan runtut.\n\nElemen: Menyimak\nPeserta didik mampu menganalisis dan mengevaluasi informasi berupa gagasan, pikiran, perasaan, pandangan, arahan atau pesan yang akurat dari berbagai tipe teks (nonfiksi dan fiksi) lisan, audiovisual, dan aural dalam bentuk monolog, dialog, dan gelar wicara.\n\nElemen: Membaca dan Memirsa\nPeserta didik memahami informasi berupa gagasan, pikiran, pandangan, arahan atau pesan dari berbagai jenis teks misalnya teks deskripsi, narasi, puisi, eksplanasi dan eksposisi dari sumber visual dan audiovisual untuk menemukan makna yang tersurat dan tersirat.\n\nElemen: Berbicara dan Mempresentasikan\nPeserta didik mampu menyampaikan gagasan, pikiran, pandangan, arahan atau pesan dengan santun secara logis dan runtut, menggunakan kosakata baru yang memiliki makna denotatif, konnotatif, dan kiasan untuk tujuan komunikasi secara kreatif.\n\nElemen: Menulis\nPeserta didik mampu menulis gagasan, pikiran, pandangan, arahan atau pesan tertulis untuk berbagai tujuan secara logis, kritis, dan kreatif dengan menggunakan ejaan yang disempurnakan (EYD).",
+      "subjectName": "Bahasa Indonesia",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": "Kelas 7",
+      "updatedAt": "2026-07-15T11:46:49.447Z"
+    },
+    {
+      "id": "cp-usr-1784115823434",
+      "title": "CP Matematika Fase C - Auto Save",
+      "content": "Bilangan\tBidang kajian Bilangan membahas tentang angka sebagai simbol bilangan, konsep bilangan, operasi hitung bilangan, dan relasi antara berbagai operasi hitung bilangan dalam sub-elemen representasi visual, sifat urutan, dan operasi.\nAljabar\tBidang kajian Aljabar membahas tentang aljabar non-formal dalam bentuk simbol gambar sampai dengan aljabar formal dalam bentuk simbol huruf yang mewakili bilangan tertentu dalam sub-elemen persamaan dan pertidaksamaan, relasi dan pola bilangan, serta rasio dan proporsi.\nPengukuran\tBidang kajian Pengukuran membahas tentang besaran-besaran pengukuran, cara mengukur besaran tertentu, dan membuktikan prinsip atau teorema terkait besaran tertentu dalam sub-elemen pengukuran besaran geometris dan non-geometris.\nGeometri\tBidang kajian Geometri membahas tentang berbagai bentuk bangun datar dan bangun ruang serta ciri-cirinya dalam sub-elemen geometri datar dan geometri ruang.\nAnalisis Data dan Peluang\tBidang kajian Analisis Data dan Peluang membahas tentang pengertian data, jenis-jenis data, pengolahan data dalam berbagai bentuk representasi, dan analisis data kuantitatif terkait pemusatan dan penyebaran data serta peluang munculnya suatu data atau kejadian tertentu dalam sub-elemen data dan representasinya, serta ketidakpastian dan peluang.\n",
+      "subjectName": "Matematika",
+      "jenjang": "SD",
+      "fase": "Fase C",
+      "kelas": "Kelas 5",
+      "updatedAt": "2026-07-15T11:43:43.434Z"
+    },
+    {
+      "id": "cp-usr-1784115697917",
+      "title": "CP Bahasa Indonesia Fase D - Auto Save",
+      "content": "Peserta didik memiliki kemampuan berbahasa untuk berkomunikasi dan bernalar sesuai dengan tujuan, konteks sosial, dan akademis. Peserta didik mampu memahami, mengolah, dan menginterpretasi informasi paparan tentang topik yang beragam dan karya sastra. Peserta didik mampu berpartisipasi aktif dalam diskusi, mempresentasikan gagasan secara lisan dan tertulis secara logis dan runtut.\n\nElemen: Menyimak\nPeserta didik mampu menganalisis dan mengevaluasi informasi berupa gagasan, pikiran, perasaan, pandangan, arahan atau pesan yang akurat dari berbagai tipe teks (nonfiksi dan fiksi) lisan, audiovisual, dan aural dalam bentuk monolog, dialog, dan gelar wicara.\n\nElemen: Membaca dan Memirsa\nPeserta didik memahami informasi berupa gagasan, pikiran, pandangan, arahan atau pesan dari berbagai jenis teks misalnya teks deskripsi, narasi, puisi, eksplanasi dan eksposisi dari sumber visual dan audiovisual untuk menemukan makna yang tersurat dan tersirat.\n\nElemen: Berbicara dan Mempresentasikan\nPeserta didik mampu menyampaikan gagasan, pikiran, pandangan, arahan atau pesan dengan santun secara logis dan runtut, menggunakan kosakata baru yang memiliki makna denotatif, konnotatif, dan kiasan untuk tujuan komunikasi secara kreatif.\n\nElemen: Menulis\nPeserta didik mampu menulis gagasan, pikiran, pandangan, arahan atau pesan tertulis untuk berbagai tujuan secara logis, kritis, dan kreatif dengan menggunakan ejaan yang disempurnakan (EYD).",
+      "subjectName": "Bahasa Indonesia",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": "Kelas 7",
+      "updatedAt": "2026-07-15T11:41:37.917Z"
+    },
+    {
+      "id": "cp-usr-1783354088157",
+      "title": "CP Bahasa Indonesia Fase D - Auto Save",
+      "content": "Peserta didik memiliki kemampuan berbahasa untuk berkomunikasi dan bernalar sesuai dengan tujuan, konteks sosial, dan akademis. Peserta didik mampu memahami, mengolah, dan menginterpretasi informasi paparan tentang topik yang beragam dan karya sastra. Peserta didik mampu berpartisipasi aktif dalam diskusi, mempresentasikan gagasan secara lisan dan tertulis secara logis dan runtut.\n\nElemen: Menyimak\nPeserta didik mampu menganalisis dan mengevaluasi informasi berupa gagasan, pikiran, perasaan, pandangan, arahan atau pesan yang akurat dari berbagai tipe teks (nonfiksi dan fiksi) lisan, audiovisual, dan aural dalam bentuk monolog, dialog, dan gelar wicara.\n\nElemen: Membaca dan Memirsa\nPeserta didik memahami informasi berupa gagasan, pikiran, pandangan, arahan atau pesan dari berbagai jenis teks misalnya teks deskripsi, narasi, puisi, eksplanasi dan eksposisi dari sumber visual dan audiovisual untuk menemukan makna yang tersurat dan tersirat.\n\nElemen: Berbicara dan Mempresentasikan\nPeserta didik mampu menyampaikan gagasan, pikiran, pandangan, arahan atau pesan dengan santun secara logis dan runtut, menggunakan kosakata baru yang memiliki makna denotatif, konnotatif, dan kiasan untuk tujuan komunikasi secara kreatif.\n\nElemen: Menulis\nPeserta didik mampu menulis gagasan, pikiran, pandangan, arahan atau pesan tertulis untuk berbagai tujuan secara logis, kritis, dan kreatif dengan menggunakan ejaan yang disempurnakan (EYD).",
+      "subjectName": "Bahasa Indonesia",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": "Kelas 7",
+      "updatedAt": "2026-07-06T16:08:08.157Z"
+    },
+    {
+      "id": "cp-usr-1783354049803",
+      "title": "CP Bahasa Indonesia Fase D - Auto Save",
+      "content": "Peserta didik memiliki kemampuan berbahasa untuk berkomunikasi dan bernalar sesuai dengan tujuan, konteks sosial, dan akademis. Peserta didik mampu memahami, mengolah, dan menginterpretasi informasi paparan tentang topik yang beragam dan karya sastra. Peserta didik mampu berpartisipasi aktif dalam diskusi, mempresentasikan gagasan secara lisan dan tertulis secara logis dan runtut.\n\nElemen: Menyimak\nPeserta didik mampu menganalisis dan mengevaluasi informasi berupa gagasan, pikiran, perasaan, pandangan, arahan atau pesan yang akurat dari berbagai tipe teks (nonfiksi dan fiksi) lisan, audiovisual, dan aural dalam bentuk monolog, dialog, dan gelar wicara.\n\nElemen: Membaca dan Memirsa\nPeserta didik memahami informasi berupa gagasan, pikiran, pandangan, arahan atau pesan dari berbagai jenis teks misalnya teks deskripsi, narasi, puisi, eksplanasi dan eksposisi dari sumber visual dan audiovisual untuk menemukan makna yang tersurat dan tersirat.\n\nElemen: Berbicara dan Mempresentasikan\nPeserta didik mampu menyampaikan gagasan, pikiran, pandangan, arahan atau pesan dengan santun secara logis dan runtut, menggunakan kosakata baru yang memiliki makna denotatif, konnotatif, dan kiasan untuk tujuan komunikasi secara kreatif.\n\nElemen: Menulis\nPeserta didik mampu menulis gagasan, pikiran, pandangan, arahan atau pesan tertulis untuk berbagai tujuan secara logis, kritis, dan kreatif dengan menggunakan ejaan yang disempurnakan (EYD).",
+      "subjectName": "Bahasa Indonesia",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": "Kelas 7",
+      "updatedAt": "2026-07-06T16:07:29.803Z"
+    },
+    {
+      "id": "cp-usr-1783353435179",
+      "title": "CP Bahasa Indonesia Fase C - Auto Save",
+      "content": "Menyimak\n\nPeserta didik mampu menganalisis informasi berupa fakta, prosedur dengan mengidentifikasikan ciri objek dan urutan proses kejadian dan nilai-nilai dari berbagai jenis teks informatif dan fiksi yang disajikan dalam bentuk lisan, teks aural (teks yang dibacakan dan/atau didengar) dan audio.  \n\nMembaca dan Memirsa\n\nPeserta didik mampu membaca kata-kata dengan berbagai pola kombinasi huruf dengan fasih dan indah serta memahami informasi dan kosakata baru yang memiliki makna denotatif, literal, konotatif, dan kiasan untuk mengidentifikasi objek, fenomena, dan karakter. Peserta didik mampu mengidentifikasi ide pokok dari teks deskripsi, narasi dan eksposisi, serta nilai-nilai yang terkandung dalam teks sastra (prosa dan pantun, puisi) dari teks dan/atau audiovisual. \n\nBerbicara dan Mempresentasikan\n\nPeserta didik mampu menyampaikan informasi secara lisan untuk tujuan menghibur dan meyakinkan mitra tutur sesuai kaidah dan konteks. Menggunakan kosakata baru yang memiliki makna denotatif, konotatif, dan kiasan; pilihan kata yang tepat sesuai dengan norma budaya; menyampaikan informasi dengan fasih dan santun. Peserta didik menyampaikan perasaan berdasarkan fakta, imajinasi (dari diri sendiri dan orang lain) secara indah dan menarik dalam bentuk prosa dan puisi dengan penggunaan kosakata secara kreatif. Peserta didik mempresentasikan gagasan, hasil pengamatan, dan pengalaman dengan logis, sistematis, efektif, kreatif, dan kritis; mempresentasikan imajinasi secara kreatif. \n\nMenulis\n\nPeserta didik mampu menulis teks eksplanasi, laporan, dan eksposisi persuasif dari gagasan, hasil pengamatan, pengalaman, dan imajinasi; menjelaskan hubungan kausalitas, serta menuangkan hasil pengamatan untuk meyakinkan pembaca. Peserta didik mampu menggunakan kaidah kebahasaan dan kesastraan untuk menulis teks sesuai dengan konteks dan norma budaya; menggunakan kosakata baru yang memiliki makna denotatif, konotatif, dan kiasan. Peserta didik menyampaikan perasaan berdasarkan fakta, imajinasi (dari diri sendiri dan orang lain) secara indah dan menarik dalam bentuk prosa dan puisi dengan penggunaan kosakata secara kreatif. ",
+      "subjectName": "Bahasa Indonesia",
+      "jenjang": "SD",
+      "fase": "Fase C",
+      "kelas": "Kelas 6",
+      "updatedAt": "2026-07-06T15:57:15.179Z"
+    },
+    {
+      "id": "cp-usr-1783353317015",
+      "title": "CP Bahasa Indonesia Fase D - Auto Save",
+      "content": "Peserta didik memiliki kemampuan berbahasa untuk berkomunikasi dan bernalar sesuai dengan tujuan, konteks sosial, dan akademis. Peserta didik mampu memahami, mengolah, dan menginterpretasi informasi paparan tentang topik yang beragam dan karya sastra. Peserta didik mampu berpartisipasi aktif dalam diskusi, mempresentasikan gagasan secara lisan dan tertulis secara logis dan runtut.\n\nElemen: Menyimak\nPeserta didik mampu menganalisis dan mengevaluasi informasi berupa gagasan, pikiran, perasaan, pandangan, arahan atau pesan yang akurat dari berbagai tipe teks (nonfiksi dan fiksi) lisan, audiovisual, dan aural dalam bentuk monolog, dialog, dan gelar wicara.\n\nElemen: Membaca dan Memirsa\nPeserta didik memahami informasi berupa gagasan, pikiran, pandangan, arahan atau pesan dari berbagai jenis teks misalnya teks deskripsi, narasi, puisi, eksplanasi dan eksposisi dari sumber visual dan audiovisual untuk menemukan makna yang tersurat dan tersirat.\n\nElemen: Berbicara dan Mempresentasikan\nPeserta didik mampu menyampaikan gagasan, pikiran, pandangan, arahan atau pesan dengan santun secara logis dan runtut, menggunakan kosakata baru yang memiliki makna denotatif, konnotatif, dan kiasan untuk tujuan komunikasi secara kreatif.\n\nElemen: Menulis\nPeserta didik mampu menulis gagasan, pikiran, pandangan, arahan atau pesan tertulis untuk berbagai tujuan secara logis, kritis, dan kreatif dengan menggunakan ejaan yang disempurnakan (EYD).",
+      "subjectName": "Bahasa Indonesia",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": "Kelas 7",
+      "updatedAt": "2026-07-06T15:55:17.015Z"
+    },
+    {
+      "id": "cp-usr-1783353303559",
+      "title": "CP Bahasa Indonesia Fase A - Auto Save",
+      "content": "Menyimak\n\nPeserta didik mampu menganalisis informasi berupa fakta, prosedur dengan mengidentifikasikan ciri objek dan urutan proses kejadian dan nilai-nilai dari berbagai jenis teks informatif dan fiksi yang disajikan dalam bentuk lisan, teks aural (teks yang dibacakan dan/atau didengar) dan audio.  \n\nMembaca dan Memirsa\n\nPeserta didik mampu membaca kata-kata dengan berbagai pola kombinasi huruf dengan fasih dan indah serta memahami informasi dan kosakata baru yang memiliki makna denotatif, literal, konotatif, dan kiasan untuk mengidentifikasi objek, fenomena, dan karakter. Peserta didik mampu mengidentifikasi ide pokok dari teks deskripsi, narasi dan eksposisi, serta nilai-nilai yang terkandung dalam teks sastra (prosa dan pantun, puisi) dari teks dan/atau audiovisual. \n\nBerbicara dan Mempresentasikan\n\nPeserta didik mampu menyampaikan informasi secara lisan untuk tujuan menghibur dan meyakinkan mitra tutur sesuai kaidah dan konteks. Menggunakan kosakata baru yang memiliki makna denotatif, konotatif, dan kiasan; pilihan kata yang tepat sesuai dengan norma budaya; menyampaikan informasi dengan fasih dan santun. Peserta didik menyampaikan perasaan berdasarkan fakta, imajinasi (dari diri sendiri dan orang lain) secara indah dan menarik dalam bentuk prosa dan puisi dengan penggunaan kosakata secara kreatif. Peserta didik mempresentasikan gagasan, hasil pengamatan, dan pengalaman dengan logis, sistematis, efektif, kreatif, dan kritis; mempresentasikan imajinasi secara kreatif. \n\nMenulis\n\nPeserta didik mampu menulis teks eksplanasi, laporan, dan eksposisi persuasif dari gagasan, hasil pengamatan, pengalaman, dan imajinasi; menjelaskan hubungan kausalitas, serta menuangkan hasil pengamatan untuk meyakinkan pembaca. Peserta didik mampu menggunakan kaidah kebahasaan dan kesastraan untuk menulis teks sesuai dengan konteks dan norma budaya; menggunakan kosakata baru yang memiliki makna denotatif, konotatif, dan kiasan. Peserta didik menyampaikan perasaan berdasarkan fakta, imajinasi (dari diri sendiri dan orang lain) secara indah dan menarik dalam bentuk prosa dan puisi dengan penggunaan kosakata secara kreatif. ",
+      "subjectName": "Bahasa Indonesia",
+      "jenjang": "SD",
+      "fase": "Fase A",
+      "kelas": "Kelas 1",
+      "updatedAt": "2026-07-06T15:55:03.560Z"
+    },
+    {
+      "id": "cp-usr-1783350523907",
+      "title": "CP Bahasa Indonesia Fase D - Auto Save",
+      "content": "Peserta didik memiliki kemampuan berbahasa untuk berkomunikasi dan bernalar sesuai dengan tujuan, konteks sosial, dan akademis. Peserta didik mampu memahami, mengolah, dan menginterpretasi informasi paparan tentang topik yang beragam dan karya sastra. Peserta didik mampu berpartisipasi aktif dalam diskusi, mempresentasikan gagasan secara lisan dan tertulis secara logis dan runtut.\n\nElemen: Menyimak\nPeserta didik mampu menganalisis dan mengevaluasi informasi berupa gagasan, pikiran, perasaan, pandangan, arahan atau pesan yang akurat dari berbagai tipe teks (nonfiksi dan fiksi) lisan, audiovisual, dan aural dalam bentuk monolog, dialog, dan gelar wicara.\n\nElemen: Membaca dan Memirsa\nPeserta didik memahami informasi berupa gagasan, pikiran, pandangan, arahan atau pesan dari berbagai jenis teks misalnya teks deskripsi, narasi, puisi, eksplanasi dan eksposisi dari sumber visual dan audiovisual untuk menemukan makna yang tersurat dan tersirat.\n\nElemen: Berbicara dan Mempresentasikan\nPeserta didik mampu menyampaikan gagasan, pikiran, pandangan, arahan atau pesan dengan santun secara logis dan runtut, menggunakan kosakata baru yang memiliki makna denotatif, konnotatif, dan kiasan untuk tujuan komunikasi secara kreatif.\n\nElemen: Menulis\nPeserta didik mampu menulis gagasan, pikiran, pandangan, arahan atau pesan tertulis untuk berbagai tujuan secara logis, kritis, dan kreatif dengan menggunakan ejaan yang disempurnakan (EYD).",
+      "subjectName": "Bahasa Indonesia",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": "Kelas 7",
+      "updatedAt": "2026-07-06T15:08:43.907Z"
+    },
+    {
+      "id": "cp-sample-1",
+      "title": "CP Bahasa Indonesia SMP Fase D (Terbaru)",
+      "content": "Peserta didik memiliki kemampuan berbahasa untuk berkomunikasi dan bernalar sesuai dengan tujuan, konteks sosial, dan akademis. Peserta didik mampu memahami, mengolah, dan menginterpretasi informasi paparan tentang topik yang beragam dan karya sastra. Peserta didik mampu berpartisipasi aktif dalam diskusi, mempresentasikan gagasan secara lisan dan tertulis secara logis dan runtut.\n\nElemen: Menyimak\nPeserta didik mampu menganalisis dan mengevaluasi informasi berupa gagasan, pikiran, perasaan, pandangan, arahan atau pesan yang akurat dari berbagai tipe teks (nonfiksi dan fiksi) lisan, audiovisual, dan aural dalam bentuk monolog, dialog, dan gelar wicara.\n\nElemen: Membaca dan Memirsa\nPeserta didik memahami informasi berupa gagasan, pikiran, pandangan, arahan atau pesan dari berbagai jenis teks misalnya teks deskripsi, narasi, puisi, eksplanasi dan eksposisi dari sumber visual dan audiovisual untuk menemukan makna yang tersurat dan tersirat.\n\nElemen: Berbicara dan Mempresentasikan\nPeserta didik mampu menyampaikan gagasan, pikiran, pandangan, arahan atau pesan dengan santun secara logis dan runtut, menggunakan kosakata baru yang memiliki makna denotatif, konnotatif, dan kiasan untuk tujuan komunikasi secara kreatif.\n\nElemen: Menulis\nPeserta didik mampu menulis gagasan, pikiran, pandangan, arahan atau pesan tertulis untuk berbagai tujuan secara logis, kritis, dan kreatif dengan menggunakan ejaan yang disempurnakan (EYD).",
+      "subjectName": "Bahasa Indonesia",
+      "jenjang": "SMP",
+      "fase": "Fase D",
+      "kelas": "Kelas 7",
+      "createdAt": "2026-07-06T21:37:27.007Z",
+      "updatedAt": "2026-07-06T21:37:27.007Z"
+    },
+    {
+      "id": "cp-sample-2",
+      "title": "CP Matematika SD Fase B Kelas 4",
+      "content": "Pada akhir Fase B, peserta didik dapat menunjukkan pemahaman dan intuisi bilangan pada bilangan cacah sampai 10.000. Mereka dapat melakukan operasi penjumlahan dan pengurangan bilangan cacah sampai 1.000, serta melakukan perkalian dan pembagian sederhana.\n\nElemen: Bilangan\nPeserta didik menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan cacah sampai 10.000. Mereka dapat membaca, menulis, menentukan nilai tempat, membandingkan, dan mengurutkan bilangan cacah tersebut.\n\nElemen: Aljabar\nPeserta didik dapat mengidentifikasi, menduplikasi, dan mengembangkan pola gambar atau pola bilangan membesar dan mengecil yang melibatkan operasi penjumlahan, pengurangan, perkalian, dan pembagian.\n\nElemen: Pengukuran\nPeserta didik dapat mengukur panjang dan berat benda menggunakan satuan baku, serta memperkirakan durasi waktu secara tepat.\n\nElemen: Geometri\nPeserta didik dapat mendeskripsikan ciri-ciri berbagai bentuk bangun datar (segiempat, segitiga, lingkaran) dan bangun ruang sederhana.",
+      "subjectName": "Matematika",
+      "jenjang": "SD",
+      "fase": "Fase B",
+      "kelas": "Kelas 4",
+      "createdAt": "2026-07-06T21:37:27.007Z",
+      "updatedAt": "2026-07-06T21:37:27.007Z"
+    }
+  ],
+  "atp_documents": [
+    {
+      "id": "atp-1784115911947",
+      "title": "ATP Matematika Kelas 5 - 2026/2027",
+      "teacherId": "teacher-1",
+      "teacherName": "Nirwan Husain, S.Pd.",
+      "nip": "198908202024212050",
+      "schoolId": "school-1",
+      "schoolName": "SD Negeri 04 Buntulia",
+      "npsn": "40501838",
+      "subjectId": "sub-2",
+      "subjectName": "Matematika",
+      "jenjang": "SD",
+      "fase": "Fase C",
+      "kelas": "Kelas 5",
+      "semester": "1",
+      "schoolYear": "2026/2027",
+      "items": [
+        {
+          "elemen": "Bilangan",
+          "capaianPembelajaran": "Bidang kajian Bilangan membahas tentang angka sebagai simbol bilangan, konsep bilangan, operasi hitung bilangan, dan relasi antara berbagai operasi hitung bilangan dalam sub-elemen representasi visual, sifat urutan, dan operasi.",
+          "tujuanPembelajaran": "Peserta didik mampu membaca, menulis, menentukan nilai tempat, membandingkan, dan mengurutkan bilangan cacah sampai 100.000 dengan menggunakan representasi visual.",
+          "indikatorPembelajaran": "1. Membaca lambang bilangan cacah sampai 100.000 dengan tepat.\n2. Menulis lambang bilangan cacah sampai 100.000 berdasarkan sebutan verbalnya.\n3. Menentukan nilai tempat (puluh ribuan, ribuan, ratusan, puluhan, satuan) dari bilangan cacah sampai 100.000.\n4. Mendekomposisi bilangan cacah sampai 100.000 berdasarkan nilai tempatnya.\n5. Membandingkan dua bilangan cacah sampai 100.000 menggunakan tanda pembanding.\n6. Mengurutkan beberapa bilangan cacah sampai 100.000 dari terkecil ke terbesar atau sebaliknya.",
+          "alokasiWaktu": 12,
+          "semester": 1,
+          "id": "item-1784115899876-0",
+          "no": 1,
+          "urutan": 1
+        },
+        {
+          "elemen": "Bilangan",
+          "capaianPembelajaran": "Bidang kajian Bilangan membahas tentang angka sebagai simbol bilangan, konsep bilangan, operasi hitung bilangan, dan relasi antara berbagai operasi hitung bilangan dalam sub-elemen representasi visual, sifat urutan, dan operasi.",
+          "tujuanPembelajaran": "Peserta didik mampu melakukan operasi perkalian dan pembagian bilangan cacah sampai 100.000 dengan terampil.",
+          "indikatorPembelajaran": "1. Menghitung hasil perkalian bilangan cacah tiga angka dengan dua angka menggunakan metode bersusun.\n2. Menghitung hasil pembagian bilangan cacah tiga angka dengan satu angka tanpa sisa.\n3. Memecahkan operasi hitung pembagian bilangan cacah dengan sisa hasil bagi.\n4. Mengestimasi hasil perkalian dan pembagian bilangan cacah dalam konteks kehidupan sehari-hari.\n5. Menyelesaikan masalah kontekstual yang melibatkan operasi perkalian dan pembagian bilangan cacah secara mandiri.",
+          "alokasiWaktu": 10,
+          "semester": 1,
+          "id": "item-1784115899876-1",
+          "no": 2,
+          "urutan": 2
+        },
+        {
+          "elemen": "Bilangan",
+          "capaianPembelajaran": "Bidang kajian Bilangan membahas tentang angka sebagai simbol bilangan, konsep bilangan, operasi hitung bilangan, dan relasi antara berbagai operasi hitung bilangan dalam sub-elemen representasi visual, sifat urutan, dan operasi.",
+          "tujuanPembelajaran": "Peserta didik mampu menganalisis konsep kelipatan, faktor, Kelipatan Persekutuan Terkecil (KPK), dan Faktor Persekutuan Terbesar (FPB) untuk menyelesaikan masalah.",
+          "indikatorPembelajaran": "1. Mengidentifikasi kelipatan dan faktor dari suatu bilangan bulat.\n2. Menentukan kelipatan persekutuan dan faktor persekutuan dari dua bilangan.\n3. Menghitung Kelipatan Persekutuan Terkecil (KPK) dari dua bilangan menggunakan pohon faktor.\n4. Menghitung Faktor Persekutuan Terbesar (FPB) dari dua bilangan menggunakan faktorisasi prima.\n5. Menyelesaikan soal cerita dalam kehidupan sehari-hari yang berkaitan dengan konsep KPK.\n6. Menyelesaikan soal cerita dalam kehidupan sehari-hari yang berkaitan dengan konsep FPB.",
+          "alokasiWaktu": 12,
+          "semester": 1,
+          "id": "item-1784115899876-2",
+          "no": 3,
+          "urutan": 3
+        },
+        {
+          "elemen": "Bilangan",
+          "capaianPembelajaran": "Bidang kajian Bilangan membahas tentang angka sebagai simbol bilangan, konsep bilangan, operasi hitung bilangan, dan relasi antara berbagai operasi hitung bilangan dalam sub-elemen representasi visual, sifat urutan, dan operasi.",
+          "tujuanPembelajaran": "Peserta didik mampu membandingkan, mengurutkan, dan mengubah pecahan biasa, pecahan campuran, desimal, dan persen ke dalam bentuk representasi lainnya.",
+          "indikatorPembelajaran": "1. Mengidentifikasi pecahan biasa dan pecahan campuran menggunakan gambar representasi visual.\n2. Mengubah pecahan biasa menjadi pecahan campuran dan sebaliknya dengan tepat.\n3. Mengubah pecahan biasa atau campuran menjadi bentuk desimal persepuluhan dan perseratusan.\n4. Mengubah pecahan ke dalam bentuk persen secara terampil.\n5. Menyederhanakan pecahan ke dalam bentuk paling sederhana menggunakan FPB.\n6. Membandingkan nilai dua pecahan yang memiliki penyebut berbeda menggunakan representasi visual.\n7. Mengurutkan sekelompok pecahan yang berbeda jenis dari nilai terkecil ke terbesar.",
+          "alokasiWaktu": 14,
+          "semester": 1,
+          "id": "item-1784115899876-3",
+          "no": 4,
+          "urutan": 4
+        },
+        {
+          "elemen": "Bilangan",
+          "capaianPembelajaran": "Bidang kajian Bilangan membahas tentang angka sebagai simbol bilangan, konsep bilangan, operasi hitung bilangan, dan relasi antara berbagai operasi hitung bilangan dalam sub-elemen representasi visual, sifat urutan, dan operasi.",
+          "tujuanPembelajaran": "Peserta didik mampu memecahkan operasi hitung penjumlahan dan pengurangan pecahan biasa dan pecahan campuran dengan penyebut berbeda.",
+          "indikatorPembelajaran": "1. Menyamakan penyebut dari dua pecahan yang berbeda menggunakan konsep KPK.\n2. Menghitung hasil penjumlahan dua pecahan biasa berpenyebut berbeda secara tepat.\n3. Menghitung hasil pengurangan dua pecahan biasa berpenyebut berbeda secara tepat.\n4. Melakukan penjumlahan pecahan campuran berpenyebut berbeda dengan teknik pengelompokan.\n5. Melakukan pengurangan pecahan campuran berpenyebut berbeda secara terstruktur.\n6. Menganalisis kesalahan komputasi pada operasi penjumlahan atau pengurangan pecahan.\n7. Menyelesaikan masalah sehari-hari yang melibatkan penjumlahan dan pengurangan pecahan berpenyebut berbeda.",
+          "alokasiWaktu": 14,
+          "semester": 1,
+          "id": "item-1784115899876-4",
+          "no": 5,
+          "urutan": 5
+        },
+        {
+          "elemen": "Aljabar",
+          "capaianPembelajaran": "Bidang kajian Aljabar membahas tentang aljabar non-formal dalam bentuk simbol gambar sampai dengan aljabar formal dalam bentuk simbol huruf yang mewakili bilangan tertentu dalam sub-elemen persamaan dan pertidaksamaan, relasi dan pola bilangan, serta rasio dan proporsi.",
+          "tujuanPembelajaran": "Peserta didik mampu menemukan, melanjutkan, dan menciptakan pola gambar dan pola bilangan membesar dan mengecil secara mandiri.",
+          "indikatorPembelajaran": "1. Mengidentifikasi aturan dalam suatu pola gambar membesar yang disajikan secara visual.\n2. Melanjutkan barisan pola gambar mengecil berdasarkan aturan yang telah ditemukan.\n3. Menentukan suku berikutnya dari pola bilangan membesar dengan operasi penjumlahan atau perkalian.\n4. Menentukan suku berikutnya dari pola bilangan mengecil dengan operasi pengurangan atau pembagian.\n5. Membuat pola gambar atau pola bilangan sendiri berdasarkan aturan penjumlahan atau pengurangan tertentu.",
+          "alokasiWaktu": 10,
+          "semester": 1,
+          "id": "item-1784115899876-5",
+          "no": 6,
+          "urutan": 6
+        },
+        {
+          "elemen": "Pengukuran",
+          "capaianPembelajaran": "Bidang kajian Pengukuran membahas tentang besaran-besaran pengukuran, cara mengukur besaran tertentu, dan membuktikan prinsip atau teorema terkait besaran tertentu dalam sub-elemen pengukuran besaran geometris dan non-geometris.",
+          "tujuanPembelajaran": "Peserta didik mampu mengukur, membandingkan, dan mengonversi satuan luas dan volume menggunakan satuan baku secara akurat.",
+          "indikatorPembelajaran": "1. Mengidentifikasi satuan baku untuk pengukuran luas (meter persegi) dan volume (meter kubik, liter).\n2. Melakukan konversi satuan luas dari tingkat yang lebih tinggi ke tingkat yang lebih rendah.\n3. Melakukan konversi satuan volume (kubik dan liter) untuk menyelesaikan masalah matematis.\n4. Membandingkan ukuran luas atau volume dua objek atau tempat yang berbeda dengan satuan yang seragam.\n5. Menyelesaikan soal cerita kontekstual yang berkaitan dengan konversi satuan luas dan volume dalam kehidupan sehari-hari.",
+          "alokasiWaktu": 10,
+          "semester": 1,
+          "id": "item-1784115899876-6",
+          "no": 7,
+          "urutan": 7
+        },
+        {
+          "elemen": "Geometri",
+          "capaianPembelajaran": "Bidang kajian Geometri membahas tentang berbagai bentuk bangun datar dan bangun ruang serta ciri-cirinya dalam sub-elemen geometri datar dan geometri ruang.",
+          "tujuanPembelajaran": "Peserta didik mampu menganalisis ciri-ciri berbagai bentuk bangun datar berdasarkan sisi dan sudutnya untuk menggambar objek geometris.",
+          "indikatorPembelajaran": "1. Mengklasifikasi berbagai jenis segitiga berdasarkan panjang sisi dan besar sudutnya.\n2. Menganalisis ciri-ciri bangun datar segiempat (persegi, persegi panjang, jajar genjang, trapesium).\n3. Menentukan jenis sudut (lancip, siku-siku, tumpul) pada berbagai sudut bangun datar menggunakan busur derajat.\n4. Menggambar bangun datar secara presisi berdasarkan karakteristik panjang sisi dan besar sudut yang ditentukan.",
+          "alokasiWaktu": 8,
+          "semester": 1,
+          "id": "item-1784115899876-7",
+          "no": 8,
+          "urutan": 8
+        }
+      ],
+      "createdAt": "2026-07-15T11:45:11.947Z",
+      "updatedAt": "2026-07-15T11:45:15.069Z"
+    },
+    {
+      "id": "atp-1783353462512",
+      "title": "ATP Bahasa Indonesia Kelas 6 - 2026/2027",
+      "teacherId": "teacher-1",
+      "teacherName": "Sabrun Jafar, S.Pd.",
+      "nip": "19920815 201804 1 002",
+      "schoolId": "school-1",
+      "schoolName": "SMP Negeri 1 Nusantara",
+      "npsn": "20103241",
+      "subjectId": "sub-1",
+      "subjectName": "Bahasa Indonesia",
+      "jenjang": "SD",
+      "fase": "Fase C",
+      "kelas": "Kelas 6",
+      "semester": "1",
+      "schoolYear": "2026/2027",
+      "items": [
+        {
+          "elemen": "Menyimak",
+          "capaianPembelajaran": "Peserta didik mampu menganalisis informasi berupa fakta, prosedur dengan mengidentifikasikan ciri objek dan urutan proses kejadian dan nilai-nilai dari berbagai jenis teks informatif dan fiksi yang disajikan dalam bentuk lisan, teks aural (teks yang dibacakan dan/atau didengar) dan audio.",
+          "tujuanPembelajaran": "Peserta didik mampu menganalisis informasi berupa fakta dan prosedur dengan mengidentifikasi ciri objek serta urutan proses kejadian dari teks informatif lisan atau audio secara kritis.",
+          "indikatorPembelajaran": "1. Mengidentifikasi ciri-ciri objek dan urutan kejadian dari teks prosedur lisan yang didengar dengan tepat.\n2. Menganalisis kebenaran informasi berupa fakta dari teks informatif lisan atau rekaman audio.\n3. Menjelaskan kembali isi teks informatif yang didengar menggunakan bahasa sendiri secara runut.",
+          "alokasiWaktu": 12,
+          "semester": 1,
+          "id": "item-1783377585647-0",
+          "no": 1,
+          "urutan": 1
+        },
+        {
+          "elemen": "Menyimak",
+          "capaianPembelajaran": "Peserta didik mampu menganalisis informasi berupa fakta, prosedur dengan mengidentifikasikan ciri objek dan urutan proses kejadian dan nilai-nilai dari berbagai jenis teks informatif dan fiksi yang disajikan dalam bentuk lisan, teks aural (teks yang dibacakan dan/atau didengar) dan audio.",
+          "tujuanPembelajaran": "Peserta didik mampu mengevaluasi dan menyimpulkan nilai-nilai kehidupan yang tersirat maupun tersurat dari berbagai teks fiksi aural secara tepat.",
+          "indikatorPembelajaran": "1. Menyebutkan tokoh, latar, dan alur dari teks fiksi aural yang dibacakan.\n2. Menganalisis nilai-nilai moral atau pesan amanat dari teks fiksi lisan yang didengarkan.\n3. Mengaitkan nilai-nilai dalam teks fiksi dengan pengalaman kehidupan sehari-hari.",
+          "alokasiWaktu": 12,
+          "semester": 1,
+          "id": "item-1783377585647-1",
+          "no": 2,
+          "urutan": 2
+        },
+        {
+          "elemen": "Membaca dan Memirsa",
+          "capaianPembelajaran": "Peserta didik mampu membaca kata-kata dengan berbagai pola kombinasi huruf dengan fasih dan indah serta memahami informasi dan kosakata baru yang memiliki makna denotatif, literal, konotatif, dan kiasan untuk mengidentifikasi objek, fenomena, dan karakter. Peserta didik mampu mengidentifikasi ide pokok dari teks deskripsi, narasi dan eksposisi, serta nilai-nilai yang terkaintung dalam teks sastra (prosa dan pantun, puisi) dari teks dan/atau audiovisual.",
+          "tujuanPembelajaran": "Peserta didik mampu membaca nyaring dengan fasih dan indah serta menginterpretasikan makna kata denotatif, literal, konotatif, dan kiasan untuk mengidentifikasi objek, fenomena, dan karakter tokoh.",
+          "indikatorPembelajaran": "1. Membaca teks dengan artikulasi, intonasi, dan ekspresi yang tepat dan indah.\n2. Menemukan kosakata baru dalam teks dan menjelaskan maknanya secara denotatif, literal, konotatif, atau kiasan.\n3. Mengidentifikasi karakteristik tokoh atau fenomena alam/sosial yang digambarkan dalam teks.",
+          "alokasiWaktu": 16,
+          "semester": 1,
+          "id": "item-1783377585647-2",
+          "no": 3,
+          "urutan": 3
+        },
+        {
+          "elemen": "Membaca dan Memirsa",
+          "capaianPembelajaran": "Peserta didik mampu membaca kata-kata dengan berbagai pola kombinasi huruf dengan fasih dan indah serta memahami informasi dan kosakata baru yang memiliki makna denotatif, literal, konotatif, dan kiasan untuk mengidentifikasi objek, fenomena, dan karakter. Peserta didik mampu mengidentifikasi ide pokok dari teks deskripsi, narasi dan eksposisi, serta nilai-nilai yang terkandung dalam teks sastra (prosa dan pantun, puisi) dari teks dan/atau audiovisual.",
+          "tujuanPembelajaran": "Peserta didik mampu menganalisis ide pokok dan menyimpulkan nilai-nilai luhur yang terkandung dalam teks deskripsi, narasi, eksposisi, serta teks sastra (prosa, pantun, dan puisi) baik cetak maupun audiovisual.",
+          "indikatorPembelajaran": "1. Menentukan ide pokok dan gagasan pendukung dari setiap paragraf pada teks deskripsi, narasi, dan eksposisi.\n2. Menjelaskan nilai-nilai estetika dan moral yang terkandung dalam puisi, pantun, atau prosa yang dibaca.\n3. Membandingkan informasi dari dua teks berbeda namun memiliki tema yang serupa.",
+          "alokasiWaktu": 18,
+          "semester": 1,
+          "id": "item-1783377585647-3",
+          "no": 4,
+          "urutan": 4
+        },
+        {
+          "elemen": "Berbicara dan Mempresentasikan",
+          "capaianPembelajaran": "Peserta didik mampu menyampaikan informasi secara lisan untuk tujuan menghibur dan meyakinkan mitra tutur sesuai kaidah dan konteks. Menggunakan kosakata baru yang memiliki makna denotatif, konotatif, dan kiasan; pilihan kata yang tepat sesuai dengan norma budaya; menyampaikan informasi dengan fasih dan santun. Peserta didik menyampaikan perasaan berdasarkan fakta, imajinasi (dari diri sendiri dan orang lain) secara indah dan menarik dalam bentuk prosa dan puisi dengan penggunaan kosakata secara kreatif. Peserta didik mempresentasikan gagasan, hasil pengamatan, dan pengalaman dengan logis, sistematis, efektif, kreatif, dan kritis; mempresentasikan imajinasi secara kreatif.",
+          "tujuanPembelajaran": "Peserta didik mampu menyajikan informasi secara lisan menggunakan kosakata yang kaya (denotatif, konotatif, kiasan) secara fasih, santun, dan sesuai dengan norma budaya untuk menghibur atau meyakinkan mitra tutur.",
+          "indikatorPembelajaran": "1. Menyampaikan pidato atau cerita pendek secara lisan dengan artikulasi yang jelas dan sikap tubuh yang santun.\n2. Menggunakan pilihan kata (diksi) yang sesuai dengan norma budaya setempat saat berbicara dengan berbagai mitra tutur.\n3. Menggunakan gaya bahasa yang komunikatif dan variasi kosakata konotatif/kiasan untuk menarik perhatian pendengar.",
+          "alokasiWaktu": 16,
+          "semester": 1,
+          "id": "item-1783377585647-4",
+          "no": 5,
+          "urutan": 5
+        },
+        {
+          "elemen": "Berbicara dan Mempresentasikan",
+          "capaianPembelajaran": "Peserta didik mampu menyampaikan informasi secara lisan untuk tujuan menghibur dan meyakinkan mitra tutur sesuai kaidah dan konteks. Menggunakan kosakata baru yang memiliki makna denotatif, konotatif, dan kiasan; pilihan kata yang tepat sesuai dengan norma budaya; menyampaikan informasi dengan fasih dan santun. Peserta didik menyampaikan perasaan berdasarkan fakta, imajinasi (dari diri sendiri dan orang lain) secara indah dan menarik dalam bentuk prosa dan puisi dengan penggunaan kosakata secara kreatif. Peserta didik mempresentasikan gagasan, hasil pengamatan, dan pengalaman dengan logis, sistematis, efektif, kreatif, dan kritis; mempresentasikan imajinasi secara kreatif.",
+          "tujuanPembelajaran": "Peserta didik mampu mempresentasikan gagasan, hasil pengamatan, pengalaman, serta karya imajinatif (prosa/puisi) secara logis, sistematis, efektif, dan kreatif.",
+          "indikatorPembelajaran": "1. Mempresentasikan laporan hasil pengamatan lingkungan sekolah secara sistematis dan runtut.\n2. Mengemukakan pendapat atau tanggapan kritis terhadap suatu isu sosial secara logis dan sopan.\n3. Membaca atau mendeklamasikan puisi/prosa hasil karya pribadi dengan penjiwaan dan kreativitas tinggi.",
+          "alokasiWaktu": 18,
+          "semester": 1,
+          "id": "item-1783377585647-5",
+          "no": 6,
+          "urutan": 6
+        },
+        {
+          "elemen": "Menulis",
+          "capaianPembelajaran": "Peserta didik mampu menulis teks eksplanasi, laporan, dan eksposisi persuasif dari gagasan, hasil pengamatan, pengalaman, dan imajinasi; menjelaskan hubungan kausalitas, serta menuangkan hasil pengamatan untuk meyakinkan pembaca. Peserta didik mampu menggunakan kaidah kebahasaan dan kesastraan untuk menulis teks sesuai dengan konteks dan norma budaya; menggunakan kosakata baru yang memiliki makna denotatif, konotatif, dan kiasan. Peserta didik menyampaikan perasaan berdasarkan fakta, imajinasi (dari diri sendiri dan orang lain) secara indah dan menarik dalam bentuk prosa dan puisi dengan penggunaan kosakata secara kreatif.",
+          "tujuanPembelajaran": "Peserta didik mampu memproduksi teks eksplanasi, laporan hasil pengamatan, dan eksposisi persuasif dengan struktur yang benar untuk menjelaskan hubungan kausalitas dan meyakinkan pembaca.",
+          "indikatorPembelajaran": "1. Menyusun draf teks eksplanasi ilmiah yang menunjukkan hubungan sebab-akibat dengan logis.\n2. Menulis laporan hasil pengamatan sederhana dengan struktur yang baku dan objektif.\n3. Membuat paragraf eksposisi persuasif menggunakan argumentasi yang kuat untuk memengaruhi pembaca.",
+          "alokasiWaktu": 18,
+          "semester": 1,
+          "id": "item-1783377585647-6",
+          "no": 7,
+          "urutan": 7
+        },
+        {
+          "elemen": "Menulis",
+          "capaianPembelajaran": "Peserta didik mampu menulis teks eksplanasi, laporan, dan eksposisi persuasif dari gagasan, hasil pengamatan, pengalaman, dan imajinasi; menjelaskan hubungan kausalitas, serta menuangkan hasil pengamatan untuk meyakinkan pembaca. Peserta didik mampu menggunakan kaidah kebahasaan dan kesastraan untuk menulis teks sesuai dengan konteks dan norma budaya; menggunakan kosakata baru yang memiliki makna denotatif, konotatif, dan kiasan. Peserta didik menyampaikan perasaan berdasarkan fakta, imajinasi (dari diri sendiri dan orang lain) secara indah dan menarik dalam bentuk prosa dan puisi dengan penggunaan kosakata secara kreatif.",
+          "tujuanPembelajaran": "Peserta didik mampu menulis teks kreatif berupa prosa atau puisi berdasarkan fakta, imajinasi, atau perasaan pribadi dengan menerapkan kaidah kebahasaan dan norma budaya secara kreatif.",
+          "indikatorPembelajaran": "1. Menulis puisi bebas atau pantun menggunakan pilihan kata berima dan makna kiasan secara kreatif.\n2. Mengarang cerita pendek (prosa fiksi) yang menarik berdasarkan imajinasi atau pengalaman pribadi.\n3. Mengaplikasikan kaidah ejaan Bahasa Indonesia yang disempurnakan (EYD) dan tanda baca secara tepat dalam tulisan fiksi.",
+          "alokasiWaktu": 16,
+          "semester": 1,
+          "id": "item-1783377585647-7",
+          "no": 8,
+          "urutan": 8
+        }
+      ],
+      "createdAt": "2026-07-06T15:57:42.512Z",
+      "updatedAt": "2026-07-06T15:57:46.067Z"
+    }
+  ],
+  "history_generate": [
+    {
+      "id": "hist-1784115899876",
+      "userId": "user-1",
+      "userName": "Nirwan Husain, S.Pd.",
+      "subjectName": "Matematika",
+      "kelas": "Kelas 5",
+      "timestamp": "2026-07-15T11:44:59.876Z",
+      "modelName": "gemini-3.5-flash",
+      "status": "Success",
+      "durationMs": 61122
+    },
+    {
+      "id": "hist-1783377585647",
+      "userId": "user-1",
+      "userName": "Sabrun Jafar, S.Pd.",
+      "subjectName": "Bahasa Indonesia",
+      "kelas": "Kelas 6",
+      "timestamp": "2026-07-06T22:39:45.647Z",
+      "modelName": "gemini-3.5-flash",
+      "status": "Success",
+      "durationMs": 17269
+    }
+  ],
+  "downloads": [],
+  "bloomKko": {
+    "C1_Mengingat": [
+      "Menyebutkan",
+      "Menghafal",
+      "Mengidentifikasi",
+      "Menunjukkan",
+      "Membaca",
+      "Menuliskan",
+      "Menandai",
+      "Mengingat kembali",
+      "Mencatat"
+    ],
+    "C2_Memahami": [
+      "Menjelaskan",
+      "Merangkum",
+      "Menyimpulkan",
+      "Membedakan",
+      "Mengklasifikasikan",
+      "Menggambarkan",
+      "Menerjemahkan",
+      "Menginterpretasi"
+    ],
+    "C3_Menerapkan": [
+      "Menggunakan",
+      "Menghitung",
+      "Melaksanakan",
+      "Menyusun",
+      "Mempraktikkan",
+      "Mendemonstrasikan",
+      "Memecahkan",
+      "Mengoperasikan"
+    ],
+    "C4_Menganalisis": [
+      "Menelaah",
+      "Membandingkan",
+      "Mengaitkan",
+      "Memilih",
+      "Mendiagnosis",
+      "Menguji",
+      "Menganalisis",
+      "Mengoreksi"
+    ],
+    "C5_Mengevaluasi": [
+      "Menilai",
+      "Memvalidasi",
+      "Mengkritik",
+      "Membandingkan",
+      "Rekomendasi",
+      "Menimbang",
+      "Mempertahankan",
+      "Memutuskan"
+    ],
+    "C6_Menciptakan": [
+      "Menyusun",
+      "Mendesain",
+      "Merancang",
+      "Mengembangkan",
+      "Membuat",
+      "Memformulasikan",
+      "Menciptakan",
+      "Mengonstruksi"
+    ]
+  },
+  "settings": [
+    {
+      "id": "set-1",
+      "key": "app_title",
+      "value": "SaHaJa - Penyusun ATP Kurikulum Merdeka AI",
+      "description": "Nama aplikasi di header"
+    },
+    {
+      "id": "set-2",
+      "key": "auto_save_interval_seconds",
+      "value": "3",
+      "description": "Interval auto save di frontend"
+    }
+  ]
+}
